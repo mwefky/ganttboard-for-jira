@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WBS Gantt-Chart Alternative for Jira: An Honest Comparison — GanttBoard</title>
+<meta name="description" content="Looking for a WBS Gantt-Chart alternative on Jira Cloud? An honest comparison with Ricksoft's enterprise Gantt — where it wins, where a lighter Runs-on-Atlassian app wins, and why price is not the difference.">
+<link rel="canonical" href="https://getganttboard.com/blog/wbs-gantt-chart-alternative">
+<link rel="icon" type="image/png" href="/assets/logo-144.png">
+<meta property="og:title" content="WBS Gantt-Chart Alternative for Jira: An Honest Comparison — GanttBoard">
+<meta property="og:description" content="WBS Gantt-Chart vs a lighter, Runs-on-Atlassian Gantt for Jira Cloud — data residency, setup time, and an honest look at price.">
+<meta property="og:image" content="https://getganttboard.com/assets/screenshots/01_hero.png">
+<meta property="og:url" content="https://getganttboard.com/blog/wbs-gantt-chart-alternative">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WBS Gantt-Chart Alternative for Jira: An Honest Comparison">
+<meta name="twitter:description" content="WBS Gantt-Chart vs a lighter, Runs-on-Atlassian Gantt for Jira Cloud.">
+<meta name="twitter:image" content="https://getganttboard.com/assets/screenshots/01_hero.png">
+<link rel="stylesheet" href="/assets/styles.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1PR499WHPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1PR499WHPR');
+</script>
+<script>
+
+// Auto-attach to all Marketplace CTA links
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a[href*="marketplace.atlassian.com"]').forEach(function(link) {
+    var url = link.href;
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      gtag('event', 'marketplace_click', { event_category: 'outbound', event_label: url, transport_type: 'beacon' }); window.location = url;
+    });
+  });
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand" aria-label="GanttBoard for Jira home">
+      <img src="/assets/logo-144.png" alt="GanttBoard logo">
+      <span>GanttBoard for Jira</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/docs.html">Docs</a>
+      <a href="/blog/">Blog</a>
+      <a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=landing&amp;utm_medium=nav&amp;utm_campaign=launch">Get it free</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article class="article">
+  <p class="meta">November 22, 2026 &middot; 7 minute read</p>
+  <h1>WBS Gantt-Chart alternative for Jira: an honest comparison</h1>
+  <p><strong>WBS Gantt-Chart for Jira</strong>, from Ricksoft, is one of the largest Gantt apps on the Atlassian Marketplace &mdash; around <strong>5,295 Cloud installs</strong> covering more than a million licensed users when we checked on <strong>22 November 2026</strong>. If you are reading this, you are probably already using it and wondering whether something lighter would do. Here is the honest version, including the part most comparison pages leave out: <strong>on price, WBS Gantt-Chart is slightly cheaper than we are.</strong> If cost is your only concern, you can stop reading now. If data residency, setup time, or simply using less tool is what you are after, the rest of this is for you.</p>
+
+  <h2>What WBS Gantt-Chart does well</h2>
+  <p>Credit first. WBS Gantt-Chart is built around the <strong>work-breakdown-structure</strong> model, and it does that properly &mdash; a real WBS tree, with roll-ups, that project managers trained on MS Project recognise immediately. It is genuinely an <em>enterprise</em> tool: across its Cloud base it averages roughly <strong>206 licensed users per install</strong>, which tells you who it is built for. It carries Atlassian&rsquo;s <strong>Cloud Fortified</strong> badge and participates in the Marketplace bug bounty. It has years of releases behind it (version 6.19.0 at time of writing) and the kind of enterprise track record a newer app simply cannot manufacture.</p>
+  <p>One thing worth knowing if you are weighing badges: Atlassian has <strong>stopped accepting new Cloud Fortified submissions, and existing Cloud Fortified badges stop appearing on the Marketplace after 31 December 2026</strong>, replaced by the new Atlassian Enterprise Certified programme. That is Atlassian&rsquo;s decision, not a mark against Ricksoft &mdash; but if the badge is part of why you chose the app, it is worth knowing it is being retired.</p>
+
+  <h2>Where a lighter alternative wins &mdash; and where it does not</h2>
+  <p><strong>GanttBoard for Jira</strong> is a native Forge app aimed at the part of the job most teams actually do: task bars, dependencies, critical path, baselines, and dragging a bar to reschedule. Two real differences, and one non-difference we are not going to dress up.</p>
+  <ul>
+    <li><strong>Runs on Atlassian &mdash; this is the real one.</strong> GanttBoard carries Atlassian&rsquo;s <em>Runs on Atlassian</em> badge: it runs entirely on Atlassian-hosted compute and storage, with no data egress, so your Jira data never leaves your own Cloud tenant and there is no vendor server for your security team to review. Checked on 22 November 2026, <strong>WBS Gantt-Chart does not carry that badge.</strong> If you are filling in a vendor security questionnaire, that distinction does most of the work on its own.</li>
+    <li><strong>Time-to-value.</strong> GanttBoard installs in about two minutes with no configuration. It reads the Start and Due date fields off your existing issues and draws the chart; moving a bar writes the date back to Jira. There is no WBS hierarchy to define before you see anything. That is a genuine advantage if you want a chart this afternoon &mdash; and a genuine <em>disadvantage</em> if a formal work-breakdown structure is the thing you came for.</li>
+    <li><strong>Price is not a reason to switch.</strong> We checked both listings on 22 November 2026. Both apps are <strong>free for up to 10 users</strong>. Above that, WBS Gantt-Chart works out marginally <em>cheaper</em> than GanttBoard &mdash; see the table. We would rather tell you that than have you find it out after the trial.</li>
+  </ul>
+
+  <h2>WBS Gantt-Chart vs GanttBoard: the numbers</h2>
+  <p>Everything below was read from each app&rsquo;s own Atlassian Marketplace listing on <strong>22 November 2026</strong>. Annual list prices, commercial, single instance.</p>
+  <div class="table-wrap">
+    <table class="compare">
+      <thead>
+        <tr>
+          <th>&nbsp;</th>
+          <th class="us">GanttBoard</th>
+          <th>WBS Gantt-Chart</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Price, 1&ndash;10 users</td>
+          <td class="us yes">Free forever</td>
+          <td class="yes">Free</td>
+        </tr>
+        <tr>
+          <td>Annual, 15 users</td>
+          <td class="us">$204</td>
+          <td class="yes">$198</td>
+        </tr>
+        <tr>
+          <td>Annual, 50 users</td>
+          <td class="us">$680</td>
+          <td class="yes">$660</td>
+        </tr>
+        <tr>
+          <td>Annual, 100 users</td>
+          <td class="us">$1,360</td>
+          <td class="yes">$1,320</td>
+        </tr>
+        <tr>
+          <td>Runs on Atlassian</td>
+          <td class="us yes">Yes &mdash; data stays in your tenant</td>
+          <td class="no">No</td>
+        </tr>
+        <tr>
+          <td>Cloud Fortified</td>
+          <td class="no">No</td>
+          <td class="yes">Yes <span class="muted">(programme retires 31 Dec 2026)</span></td>
+        </tr>
+        <tr>
+          <td>Dependencies, critical path, baselines</td>
+          <td class="us yes">Yes</td>
+          <td class="yes">Yes</td>
+        </tr>
+        <tr>
+          <td>Formal WBS tree &amp; roll-ups</td>
+          <td>Epic roll-up &amp; hierarchy views</td>
+          <td class="yes">Full WBS model</td>
+        </tr>
+        <tr>
+          <td>Marketplace rating</td>
+          <td>No reviews yet</td>
+          <td>2.8 / 5 from 167 reviews</td>
+        </tr>
+        <tr>
+          <td>Cloud installs</td>
+          <td>34</td>
+          <td class="yes">5,295</td>
+        </tr>
+        <tr>
+          <td>Setup time</td>
+          <td class="us yes">~2 minutes, zero config</td>
+          <td>Heavier; WBS setup</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="muted" style="font-size:.9em; margin-top:12px;">
+      <strong>All figures read from the Atlassian Marketplace on 22 November 2026.</strong>
+      Vendors change pricing and listings without notice. Confirm current rates on each
+      app&rsquo;s own listing before deciding. GanttBoard&rsquo;s own pricing is kept
+      current on our <a href="/pricing.html">pricing page</a>.
+    </p>
+  </div>
+  <p>Two rows in that table are uncomfortable for us and we have left them in. <strong>WBS Gantt-Chart has 5,295 installs and 167 reviews; GanttBoard has 34 installs and no reviews at all.</strong> We launched in 2026. If an established track record is what you are buying, we do not have one yet, and no amount of copywriting changes that. What we can tell you is exactly what the app does and exactly where your data goes.</p>
+  <p>On the published rating: 2.8 out of 5 across 167 reviews is a matter of public record on the Marketplace listing, and you should go and read those reviews yourself rather than take our summary of them. A large installed base and a mixed rating usually means a capable product that is heavier than many of its users needed &mdash; which is the whole reason a comparison like this one gets searched for.</p>
+
+  <h2 id="try">Trying the alternative (2-minute install)</h2>
+  <p>The lowest-risk way to decide is to run both. GanttBoard reads your existing issues, so there is nothing to migrate and nothing to undo.</p>
+  <ol>
+    <li><strong>Open the <a href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=blog&amp;utm_medium=wbs-install&amp;utm_campaign=launch">Marketplace listing</a></strong> and click <em>Get it now</em>. You need Jira admin on the target site.</li>
+    <li><strong>Open any Scrum or Kanban project</strong> &mdash; a <strong>GanttBoard</strong> tab appears in the sidebar.</li>
+    <li><strong>Click it.</strong> Issues with Start and Due dates appear on the timeline straight away. Drag a bar to reschedule and the date writes back to Jira.</li>
+  </ol>
+  <p>Your Jira issues stay the source of truth, so you can run GanttBoard and WBS Gantt-Chart side by side for a sprint and uninstall whichever you do not keep &mdash; one click, nothing left behind. GanttBoard is <strong>free for every team size until 1 January 2027</strong>, so an evaluation costs nothing regardless of how many people you put on it.</p>
+
+  <h2>When WBS Gantt-Chart is still the right call</h2>
+  <p>Stay with WBS Gantt-Chart if you need a <strong>formal work-breakdown structure</strong> with full roll-ups rather than a Gantt view of your issues; if your organisation standardised on it and the migration cost outweighs the benefit; if you need the <strong>enterprise track record</strong> for procurement; or if you are simply happy with it. &ldquo;It already works&rdquo; is a legitimate reason to change nothing, and switching tools has a real cost that comparison articles tend to price at zero.</p>
+  <p>Look at GanttBoard if you want a <strong>focused Gantt that installs in two minutes</strong>, if <strong>keeping project data inside your own Atlassian tenant</strong> matters to your security review, or if you are paying for a WBS model your team does not use. See <a href="/features.html">the features page</a> for the full list.</p>
+
+  <h2>Conclusion</h2>
+  <p>WBS Gantt-Chart is a serious enterprise product with a large, long-standing user base, and for teams that genuinely work in a work-breakdown structure it is a reasonable place to stay. We are not going to pretend it is expensive, because it is not &mdash; it is marginally cheaper than we are. The honest case for switching is narrower than that and comes down to two things: your data never leaving your Atlassian tenant, and having a chart on screen in two minutes instead of after a configuration session. If those are the things you care about, trying costs nothing.</p>
+  <p><a class="btn btn-primary btn-lg" href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=blog&amp;utm_medium=wbs-cornerstone&amp;utm_campaign=launch">Try GanttBoard free &rarr;</a></p>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>&copy; 2026 GanttBoard &middot; v3.46.0</div>
+    <nav aria-label="Footer">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/eula.html">EULA</a>
+      <a href="mailto:dev@getganttboard.com">Support</a>
+      <a href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira">Marketplace</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('primary-nav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
+</body>
+</html>
