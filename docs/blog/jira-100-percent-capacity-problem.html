@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why a 100% Week in Jira Can Still Be Impossible — GanttBoard</title>
+<meta name="description" content="A week that totals exactly 100% can still contain days booked past the hours in them. Why weekly capacity averages hide overload in Jira, and what to look at instead.">
+<link rel="canonical" href="https://getganttboard.com/blog/jira-100-percent-capacity-problem">
+<link rel="icon" type="image/png" href="/assets/logo-144.png">
+<meta property="og:title" content="Why a 100% Week in Jira Can Still Be Impossible — GanttBoard">
+<meta property="og:description" content="A week that totals exactly 100% can still contain days booked past the hours in them. Why weekly capacity averages hide overload in Jira, and what to look at instead.">
+<meta property="og:image" content="https://getganttboard.com/assets/screenshots/13_team_at_a_glance.png">
+<meta property="og:url" content="https://getganttboard.com/blog/jira-100-percent-capacity-problem">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/styles.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1PR499WHPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1PR499WHPR');
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a[href*="marketplace.atlassian.com"]').forEach(function(link) {
+    var url = link.href;
+    link.addEventListener('click', function(e) { e.preventDefault(); gtag('event', 'marketplace_click', { event_category: 'outbound', event_label: url, transport_type: 'beacon' }); window.location = url; });
+  });
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand" aria-label="GanttBoard for Jira home">
+      <img src="/assets/logo-144.png" alt="GanttBoard logo">
+      <span>GanttBoard for Jira</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/docs.html">Docs</a>
+      <a href="/blog/">Blog</a>
+      <a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=landing&amp;utm_medium=nav&amp;utm_campaign=launch">Get it free</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article class="article">
+  <p class="meta"><a href="/blog/">&larr; All posts</a> &middot; December 3, 2026 &middot; 6 minute read</p>
+  <h1>Why a 100% week in Jira can still be impossible</h1>
+  <p>Here is a plan that looks fine. Fourteen tasks, five people, every dependency drawn, nothing overdue. You can study it all morning and not find out that one of those five is booked twice over on Thursday.</p>
+  <p>That is not a Jira problem, and it is not a bad-planning problem. It is an <strong>arithmetic</strong> problem, and almost every capacity tool has it.</p>
+
+  <h2>The number that hides the problem</h2>
+  <p>Capacity is nearly always reported by the week. Take someone's available hours &mdash; say 40 &mdash; add up the estimates landing in that week, divide, and show a percentage. It is the obvious thing to do and it is usually right.</p>
+  <p>Now give that person a week shaped like this:</p>
+  <ul>
+    <li>Monday &mdash; 16 hours</li>
+    <li>Tuesday &mdash; 16 hours</li>
+    <li>Wednesday &mdash; 8 hours</li>
+    <li>Thursday &mdash; nothing</li>
+    <li>Friday &mdash; nothing</li>
+  </ul>
+  <p>Forty hours in a forty-hour week. <strong>Exactly 100%.</strong> Green. No flag, no warning, nothing to click. And two of those days require sixteen hours of work from a person who has eight.</p>
+  <p>The week is fine. The week is also impossible. Both statements are true, and the weekly average is the thing that lets them both be true at once.</p>
+
+  <h2>Why it survives review</h2>
+  <p>Because nothing is wrong. The estimates are right, the dates are right, the arithmetic is right. A weekly roll-up is a <em>summary</em>, and summarising is exactly the act of throwing away the shape of the thing you are summarising. The average did its job. Its job just happens to destroy the only signal that mattered here.</p>
+  <p>This is also why it rarely gets caught in review. Someone scanning a capacity report is looking for red. A week at 100% is not red. It is the best-looking number on the page that still ruins your sprint.</p>
+
+  <h2>What to look at instead</h2>
+  <p>The check you actually want is per <em>day</em>, not per week: <strong>is any single day booked past the hours that person has in it?</strong> A week can pass the weekly test and fail the daily one. The reverse is also true &mdash; someone at 120% for the week may be comfortably spread and merely need an extra day, which is a very different conversation.</p>
+  <p>So you want both numbers, and you want to be told which one you are looking at.</p>
+
+  <h2>How GanttBoard shows it</h2>
+  <p>Click <strong>Capacity</strong> and <a href="/features/capacity-planning.html">Team at a glance</a> opens above the timeline &mdash; every person, every week, twelve weeks out. It opens with a sentence rather than a dashboard:</p>
+  <img src="/assets/screenshots/13_team_at_a_glance.png" alt="Team at a glance: one line reading “1 person has a double-booked day this week — the week fits, the days do not”, above a grid of each person’s weekly load" loading="lazy" style="display:block;width:min(1040px,100vw - 32px);max-width:none;position:relative;left:50%;transform:translateX(-50%);border:1px solid var(--border,#dfe1e6);border-radius:8px;margin:20px 0;">
+  <p>Read the top line. <em>&ldquo;1 person has a double-booked day this week &mdash; the week fits, the days do not.&rdquo;</em> That is the whole distinction, stated in the words you would use to a colleague.</p>
+  <p>In the grid, Jordan Lee at 140% is the easy catch; every tool finds that one. <strong>Alex Rivera at 100% is the one that matters.</strong> The exclamation mark next to it is the tell: the week adds up, and two days inside it do not.</p>
+
+  <h2>Naming it is half the fix</h2>
+  <p>The other half is knowing where the work can go. The line underneath names <strong>who has room</strong> over the next fortnight and how many hours each person has free &mdash; so the problem and the answer are in the same glance, and you can rebalance before the sprint starts instead of explaining it afterwards.</p>
+
+  <h2>What a capacity number cannot know</h2>
+  <p>Honesty about the limits is part of making the number usable. These figures come from the assignees, estimates and dates already on your Jira issues, measured against the working days and holidays configured in GanttBoard. They do <strong>not</strong> know about leave booked in an HR system, a half-day someone mentioned in standup, or the support rota.</p>
+  <p>So GanttBoard says so, on screen, directly under the numbers rather than in a help page. A capacity figure you cannot trust is worse than no capacity figure at all, and the caveat belongs where the number is.</p>
+
+  <h2>The short version</h2>
+  <p>If your capacity view only reports weekly percentages, it is silently incapable of showing you the worst kind of overload &mdash; the one that looks like a perfect score. Ask it for days, not just weeks, and make it tell you which it is reporting.</p>
+
+  <p>GanttBoard is a native Atlassian Forge app: your project data never leaves your Atlassian Cloud tenant. Free for everyone until January 1, 2027, then free forever for teams of 10 or fewer.</p>
+  <p>Related reading: <a href="/blog/jira-resource-capacity-planning.html">resource &amp; capacity planning in Jira</a> and <a href="/blog/jira-capacity-without-time-tracking.html">capacity planning without time tracking</a>.</p>
+<p><a class="btn btn-primary btn-lg" href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=launch">Get GanttBoard free &rarr;</a></p>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>&copy; 2026 GanttBoard &middot; v3.52.0</div>
+    <nav aria-label="Footer">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/eula.html">EULA</a>
+      <a href="mailto:dev@getganttboard.com">Support</a>
+      <a href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira">Marketplace</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('primary-nav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', function(){ var open = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+  })();
+</script>
+</body>
+</html>

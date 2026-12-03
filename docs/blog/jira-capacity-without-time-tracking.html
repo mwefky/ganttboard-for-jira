@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jira Capacity Planning Without Time Tracking — GanttBoard</title>
+<meta name="description" content="You do not need a timesheet add-on to see who is overloaded in Jira. Where capacity numbers come from, the three fields that matter, and what a forecast cannot tell you.">
+<link rel="canonical" href="https://getganttboard.com/blog/jira-capacity-without-time-tracking">
+<link rel="icon" type="image/png" href="/assets/logo-144.png">
+<meta property="og:title" content="Jira Capacity Planning Without Time Tracking — GanttBoard">
+<meta property="og:description" content="You do not need a timesheet add-on to see who is overloaded in Jira. Where capacity numbers come from, the three fields that matter, and what a forecast cannot tell you.">
+<meta property="og:image" content="https://getganttboard.com/assets/screenshots/13_team_at_a_glance.png">
+<meta property="og:url" content="https://getganttboard.com/blog/jira-capacity-without-time-tracking">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/styles.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1PR499WHPR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1PR499WHPR');
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a[href*="marketplace.atlassian.com"]').forEach(function(link) {
+    var url = link.href;
+    link.addEventListener('click', function(e) { e.preventDefault(); gtag('event', 'marketplace_click', { event_category: 'outbound', event_label: url, transport_type: 'beacon' }); window.location = url; });
+  });
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand" aria-label="GanttBoard for Jira home">
+      <img src="/assets/logo-144.png" alt="GanttBoard logo">
+      <span>GanttBoard for Jira</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/docs.html">Docs</a>
+      <a href="/blog/">Blog</a>
+      <a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=landing&amp;utm_medium=nav&amp;utm_campaign=launch">Get it free</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article class="article">
+  <p class="meta"><a href="/blog/">&larr; All posts</a> &middot; December 3, 2026 &middot; 5 minute read</p>
+  <h1>Jira capacity planning without time tracking</h1>
+  <p>Most advice about capacity in Jira starts by telling you to install a timesheet app and get everyone logging hours. That is a large change to how a team works, and it is usually unnecessary. If your issues already have an assignee, an estimate and dates, you have enough to answer &ldquo;who is overloaded next week?&rdquo; today.</p>
+  <p>Here is where those numbers come from, and what you have to get right for them to be worth trusting.</p>
+
+  <h2>Capacity is a forecast, not a timesheet</h2>
+  <p>This is the distinction that makes the rest of it simple. <strong>Time tracking is about the past</strong> &mdash; what was actually spent, for billing, audit or estimation accuracy. <strong>Capacity planning is about the future</strong> &mdash; whether the work you have already committed to fits in the days available.</p>
+  <p>You do not need the first to do the second. Logged hours tell you nothing about next Thursday.</p>
+
+  <h2>The three fields that matter</h2>
+  <p>A forecast needs to know who is doing the work, how much work it is, and when it is happening. In Jira that is:</p>
+  <ul>
+    <li><strong>Assignee</strong> &mdash; unassigned work belongs to nobody, so it loads nobody. Unassigned issues are the most common reason a capacity view looks suspiciously healthy.</li>
+    <li><strong>An estimate</strong> &mdash; story points or original estimate. The unit matters less than consistency.</li>
+    <li><strong>Start and due dates</strong> &mdash; without a span, work cannot land in a week. An issue with an estimate and no dates is invisible to any forecast.</li>
+  </ul>
+  <p>Nothing here is an extra field or a custom workflow. It is the data most teams already maintain, used for a question they usually pay extra to ask.</p>
+
+  <h2>Hours have to come from somewhere</h2>
+  <p>An estimate gets spread across the days an issue spans &mdash; so a 16-hour task over two days loads 8 hours a day, and the same task compressed into one day loads 16. That is the mechanism behind the overload that <a href="/blog/jira-100-percent-capacity-problem.html">a weekly percentage can hide</a>.</p>
+  <p>Which means the result is only as good as the dates. Two habits fix most of it:</p>
+  <ul>
+    <li><strong>Give long work a real span.</strong> A three-week story squeezed onto a single due date reads as one catastrophic day.</li>
+    <li><strong>Date the work you have committed to.</strong> Backlog items with no dates should stay undated; they are not a forecast yet.</li>
+  </ul>
+
+  <h2>Working days and holidays</h2>
+  <p>A person's capacity is not seven days of eight hours. A forecast that ignores weekends and public holidays will quietly over-report how much room everyone has, and the error compounds over a quarter.</p>
+  <p>GanttBoard takes a working-days and holiday calendar and measures against it, so a four-day week is a four-day week. Set it once, per project.</p>
+
+  <h2>What you get, and what you do not</h2>
+  <p>What you get is a forward view: each person's load by week, the days booked past the hours in them, and who has free capacity to take work. Enough to rebalance a sprint before it starts.</p>
+  <p>What you do not get is actuals. This will not tell you that a task estimated at 8 hours took 30, it will not produce a billing report, and it does not know about leave booked in an HR system or a support rota. GanttBoard states that last limitation directly under the numbers rather than burying it, because a capacity figure is only useful if you know what it excludes.</p>
+  <p>If you genuinely need actuals &mdash; client billing, estimation post-mortems &mdash; you need time tracking, and no forecast replaces it. For the much more common question of whether next week fits, you already have the data.</p>
+
+  <h2>Getting to a number</h2>
+  <p>Open a project in GanttBoard, click <strong>Capacity</strong>, and <a href="/features/capacity-planning.html">Team at a glance</a> reads the assignees, estimates and dates already on your issues. There is no field mapping, no sync engine and no setup step. If the numbers look wrong, they are usually telling you something true about your data &mdash; most often that a lot of committed work has no dates on it.</p>
+
+  <p>GanttBoard is a native Atlassian Forge app: your project data never leaves your Atlassian Cloud tenant. Free for everyone until January 1, 2027, then free forever for teams of 10 or fewer.</p>
+  <p>Related reading: <a href="/blog/jira-100-percent-capacity-problem.html">why a 100% week can still be impossible</a> and <a href="/blog/jira-resource-capacity-planning.html">resource &amp; capacity planning in Jira</a>.</p>
+<p><a class="btn btn-primary btn-lg" href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=launch">Get GanttBoard free &rarr;</a></p>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>&copy; 2026 GanttBoard &middot; v3.52.0</div>
+    <nav aria-label="Footer">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/eula.html">EULA</a>
+      <a href="mailto:dev@getganttboard.com">Support</a>
+      <a href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira">Marketplace</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('primary-nav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', function(){ var open = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+  })();
+</script>
+</body>
+</html>

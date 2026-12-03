@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Resource Capacity Planning in Jira (Free) | GanttBoard</title>
-<meta name="description" content="See each assignee's workload for the week and exactly who is over capacity — before the sprint slips. Free, native to Jira, no time-tracking add-on required.">
+<meta name="description" content="See each assignee's workload for the week and exactly who is over capacity — including the 100% week whose days are double-booked. Free, native to Jira, no time-tracking add-on required.">
 <link rel="canonical" href="https://getganttboard.com/features/capacity-planning">
 <link rel="icon" type="image/png" href="/assets/logo-144.png">
 <meta property="og:title" content="Resource Capacity Planning in Jira (Free) | GanttBoard">
-<meta property="og:description" content="See each assignee's workload for the week and exactly who is over capacity — before the sprint slips. Free, native to Jira.">
-<meta property="og:image" content="https://getganttboard.com/assets/screenshots/11_capacity.png">
+<meta property="og:description" content="See each assignee's workload for the week and exactly who is over capacity — including the 100% week whose days are double-booked. Free, native to Jira.">
+<meta property="og:image" content="https://getganttboard.com/assets/screenshots/13_team_at_a_glance.png">
 <meta property="og:url" content="https://getganttboard.com/features/capacity-planning">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,15 +52,32 @@ document.addEventListener('DOMContentLoaded', function() {
 <main>
 <article class="article">
   <p class="meta"><a href="/features.html">&larr; All features</a></p>
-  <h1>Capacity planning &mdash; see who&rsquo;s over this week</h1>
-  <img src="/assets/screenshots/11_capacity.png" alt="Capacity view showing each assignee's weekly workload and who is over capacity" loading="lazy" style="width:100%;border:1px solid var(--border,#dfe1e6);border-radius:8px;margin:16px 0;">
-  <p>Native Jira can&rsquo;t tell you who&rsquo;s overloaded. GanttBoard&rsquo;s <strong>Capacity view</strong> sums each assignee&rsquo;s workload for the week and flags <strong>exactly who is over capacity</strong> &mdash; so you can rebalance before the sprint slips, not after.</p>
+  <h1>Capacity planning &mdash; who&rsquo;s over this week, and who only looks fine</h1>
+  <img src="/assets/screenshots/13_team_at_a_glance.png" alt="Team at a glance: one line reading “1 person has a double-booked day this week — the week fits, the days do not”, above a grid of each person’s weekly load and a list of who has free hours" loading="lazy" style="display:block;width:min(1040px,100vw - 32px);max-width:none;position:relative;left:50%;transform:translateX(-50%);border:1px solid var(--border,#dfe1e6);border-radius:8px;margin:20px 0;">
+  <p>Native Jira can&rsquo;t tell you who&rsquo;s overloaded. Click <strong>Capacity</strong> and <strong>Team at a glance</strong> opens above the timeline: every person, every week, twelve weeks out. There is nothing to set up &mdash; it reads the assignees, estimates and dates already on your Jira issues.</p>
+
+  <h2>It opens with a sentence, not a dashboard</h2>
+  <p>One line, in plain English, telling you the thing about next week you would want somebody to walk over and tell you. Who is over. When the first fully overloaded week lands. How many days are double-booked.</p>
+
+  <h2>100% is not the same as fine</h2>
+  <p>Someone at 140% is the easy case &mdash; every capacity tool catches it. The one that gets missed is the person sitting at exactly <strong>100%</strong>.</p>
+  <p>Their week adds up. Forty hours booked into a forty-hour week, banded green, nothing to see. But sixteen hours of it are on Thursday and sixteen on Friday &mdash; two days that cannot be worked as planned, hidden by a weekly average that is perfectly correct. GanttBoard marks that week with an exclamation mark and says so in words: <em>the week fits, the days do not.</em></p>
+  <p>It is the difference between a plan that is full and a plan that is impossible, and on a weekly total they look identical.</p>
+
+  <h2>Then it answers the obvious question</h2>
+  <p>Knowing who is over is only half of it. The next line names <strong>who has room</strong> over the next fortnight, with the hours free next to each person &mdash; so you can move the work in the same glance that found the problem, before the sprint starts rather than explaining it afterwards.</p>
+
+  <h2>And it tells you what it cannot see</h2>
+  <p>The numbers come from assignees, estimates and dates already in Jira, measured against the working days and holidays set in GanttBoard. It does not know about leave booked somewhere else &mdash; so it says that, on screen, directly under the figures. A capacity number you cannot trust is worse than no capacity number, and the limits belong next to the result, not in the documentation.</p>
+
   <ul>
-    <li><strong>Per-assignee workload bars</strong> &mdash; one glance shows the whole team&rsquo;s load for the week.</li>
-    <li><strong>Over-capacity banner</strong> &mdash; names the people who are over and by how many days.</li>
+    <li><strong>Every person, twelve weeks out</strong> &mdash; percentage of each person&rsquo;s capacity booked, by week.</li>
+    <li><strong>Double-booked days flagged</strong> &mdash; including inside weeks that total under capacity.</li>
+    <li><strong>Who has room</strong> &mdash; the people with free hours over the next two weeks, and how many.</li>
     <li><strong>Click a person to drill in</strong> &mdash; see the exact tasks driving their load, and open any one in Jira.</li>
     <li><strong>No time-tracking add-on required</strong> &mdash; it works from the dates and estimates already on your issues.</li>
   </ul>
+
   <p>It&rsquo;s the lean version of an enterprise resource module &mdash; the 20% that answers &ldquo;who&rsquo;s overloaded this week?&rdquo; without the price tag or the setup. Pair it with the <a href="/features/gantt-timeline.html">Gantt timeline</a> to move work off the overloaded people, and read the deeper guide on <a href="/blog/jira-resource-capacity-planning.html">resource &amp; capacity planning in Jira</a>.</p>
 <p><a class="btn btn-primary btn-lg" href="https://marketplace.atlassian.com/apps/2897452546/ganttboard-for-jira?utm_source=feature&amp;utm_medium=cta&amp;utm_campaign=launch">Get GanttBoard free &rarr;</a></p>
 </article>
