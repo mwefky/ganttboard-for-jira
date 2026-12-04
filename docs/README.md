@@ -40,8 +40,11 @@ also need a link from `blog/index.html`.
 
 - **The Marketplace app id `2897452546` is real.** It appears across the HTML and
   is the live listing. Do not treat it as a placeholder to be substituted.
-- **Promo date: `January 1, 2027`, everywhere.** Any page carrying a different
-  date is a P0 bug. Grep before shipping copy changes.
+- **There is no promo and no promo date.** The Marketplace tier table is live
+  and has been since at least 2026-09-03: free up to 10 users, `$1.36`/user/month
+  above that. Copy claiming the app is "free for everyone" or free until a date
+  is false — a paying customer existed the whole time it was published. Any page
+  reintroducing a promo date is a P0 bug. Grep before shipping copy changes.
 - **The demo video id is `IZAUC6g_PFU`.** Earlier ids (`vRXU3zlNmvw`,
   `YZza8h4HOvk`) are unlisted on YouTube. An unlisted video still plays when
   embedded, so a stale embed looks fine and is easy to miss.

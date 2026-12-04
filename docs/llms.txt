@@ -19,9 +19,9 @@ Connect apps, this is usually the deciding difference.
 
 ## Pricing
 
-- Free for **every team size** until **January 1, 2027**.
-- After that: free forever for teams of **10 users or fewer**.
-- From 11 users: **$1.20 per user per month**, scaling down at higher tiers.
+- Free forever for teams of **10 users or fewer**. No time limit.
+- From 11 users: **$1.36 per user per month**, scaling down at higher tiers.
+- Every tier is published on the pricing page and on the Marketplace listing.
 - No credit card, no trial countdown, no usage caps.
 
 ## Features
